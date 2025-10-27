@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学途居官方顾问 | 留学生租房</title>
+  <meta name="description" content="海外留学找房，学途有你，世界无界">
+
+  <!-- 小红书/社交平台抓取卡片信息 -->
+  <meta property="og:title" content="学途居官方顾问 | 留学生租房">
+  <meta property="og:description" content="海外留学找房，学途有你，世界无界">
+  <meta property="og:image" content="cover.png">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "PingFang SC", sans-serif;
+      background-color: #FFD9C2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    h1 {
+      margin: 40px 0 10px 0;
+      font-size: 28px;
+      color: #333333;
+    }
+    h2 {
+      margin: 0 0 20px 0;
+      font-size: 18px;
+      color: #555555;
+    }
+    .qr-container {
+      margin-top: 30px;
+      opacity: 0;
+      transform: scale(0.8);
+      animation: fadeInZoom 0.6s forwards;
+    }
+    .qr-container img {
+      width: 250px;
+      height: auto;
+    }
+    .guide-text {
+      margin-top: 15px;
+      font-size: 14px;
+      color: #555555;
+    }
+    .qr-container .fallback {
+      font-size: 14px;
+      color: red;
+      margin-top: 10px;
+    }
+    .footer {
+      margin-top: 50px;
+      font-size: 12px;
+      color: #555555;
+    }
+
+    /* 动画效果 */
+    @keyframes fadeInZoom {
+      0% { opacity: 0; transform: scale(0.8); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <h1>学途居官方顾问</h1>
+  <h2>学途有你，世界无界</h2>
+
+  <div class="qr-container" id="qrContainer">
+    <img src="./222.png" alt="企业微信二维码" onerror="showFallback(this)">
+    <p class="guide-text">长按二维码识别，添加学途居官方顾问</p>
+    <p class="fallback" id="fallbackMsg" style="display:none;">二维码加载失败，请确认 222.png 文件在同一文件夹</p>
+  </div>
+
+  <div class="footer">学途居 · 留学生公寓租赁中介</div>
+
+  <script>
+    function showFallback(img) {
+      img.style.display = 'none';
+      document.getElementById('fallbackMsg').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
